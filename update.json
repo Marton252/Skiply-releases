@@ -1,23 +1,17 @@
 {
-    "latestVersion":  "1.2.0",
-    "latestBuild":  4,
+    "latestVersion":  "1.3.0",
+    "latestBuild":  5,
     "minSupportedBuild":  1,
     "forceUpdate":  false,
-    "publishedAt":  "2026-11-28T12:25:44Z",
-    "changelogHu":  "• Hibrid Shorebird OTA (Android + iOS azonnali Dart patch)\n• Automatikus Sentry hiba- és crashjelentés + exportálható hibanapló",
-    "changelogEn":  "• Hybrid Shorebird OTA (instant Dart patches on Android \u0026 iOS)\n• Automatic Sentry crash reporting + exportable error log",
+    "publishedAt":  "2026-11-28T15:55:33Z",
+    "changelogHu":  "- Kiadas elotti teljes kod-, logika- es UI-audit javitasai (P0-P3)\n- Android Orarend Napos lista javitasa es teljes iOS Cupertino paritas (dialogusok, valasztok, toast, swipe-back)\n- Megbizhatobb hatterkovetes (online orak, pontos GPS-szures, folyamatos 7 napon tuli ujraütemezes, Android 16 BAL es Home Widget szinkron)\n- Sentry adatvedelmi es PII-szuresi javitasok, javitott ICS/naptarszinkron\n- iOS Wi-Fi entitlement, lokalizalt engedelyek es kozvetlen IPA kiadas",
+    "changelogEn":  "- Complete pre-release code, logic, native, and UI audit fixes (P0-P3)\n- Fixed Android Timetable agenda list and achieved full iOS Cupertino parity (dialogs, pickers, top toast, swipe-back)\n- More reliable background attendance tracking (online classes, GPS accuracy checks, continuous rescheduling beyond 7 days, Android 16 BAL \u0026 Home Widget sync)\n- Strengthened Sentry privacy/PII scrubbing and improved ICS/calendar sync\n- Added iOS Wi-Fi entitlement, localized permissions, and unsigned IPA release",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.2.0/skiply-1.2.0-b4.apk",
-                    "sha256":  "fd57a9e33ce26da5bad9d0f3302257bcd640bda18f07c59ff9132916aa122087",
-                    "sizeBytes":  72010302
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.3.0/skiply-1.3.0-b5.apk",
+                    "sha256":  "59e61293c2e346e83f126508e24e0dcc950713abc62e85f1295f4521c8d476e6",
+                    "sizeBytes":  72932522
                 },
     "ios":  {
-                "storeUrl":  ""
-            },
-    "shorebird":  {
-                      "forcePatchUpdate":  false,
-                      "minPatchNumber":  0,
-                      "changelogHu":  "• Hosszú címek szóhatáron történő sortörése Androidon és iOS-en is (nincs szótörés vagy ... levágás)\n• Teljes \u0027Hibanapló és hibajelentés\u0027 címsor visszaállítva",
-                      "changelogEn":  "• Clean word-boundary wrapping for long titles on both Android and iOS\n• Restored full \u0027Error log \u0026 bug report\u0027 title"
-                  }
+                "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v1.3.0"
+            }
 }
