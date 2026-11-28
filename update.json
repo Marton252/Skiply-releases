@@ -1,15 +1,15 @@
 {
-    "latestVersion":  "1.1.1",
-    "latestBuild":  3,
+    "latestVersion":  "1.2.0",
+    "latestBuild":  4,
     "minSupportedBuild":  1,
     "forceUpdate":  false,
-    "publishedAt":  "2026-11-28T10:51:11Z",
-    "changelogHu":  "• Teljes körű alkalmazáson belüli OTA frissítés (néma telepítéssel Android 12+-on)\n• Letöltési folyamatjelző finomítás (0.0 MB induló kijelzés)",
-    "changelogEn":  "• Full in-app OTA auto-updates with silent install on Android 12+\n• Download progress display polish (0.0 MB initial label)",
+    "publishedAt":  "2026-11-28T12:25:44Z",
+    "changelogHu":  "• Hibrid Shorebird OTA (Android + iOS azonnali Dart patch)\n• Automatikus Sentry hiba- és crashjelentés + exportálható hibanapló",
+    "changelogEn":  "• Hybrid Shorebird OTA (instant Dart patches on Android \u0026 iOS)\n• Automatic Sentry crash reporting + exportable error log",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.1.1/skiply-1.1.1-b3.apk",
-                    "sha256":  "d226b28e5e11fb8a2ed6d0d8815c14e2f1b0c848d24fffd3c72596a97c7bf30b",
-                    "sizeBytes":  62323108
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.2.0/skiply-1.2.0-b4.apk",
+                    "sha256":  "fd57a9e33ce26da5bad9d0f3302257bcd640bda18f07c59ff9132916aa122087",
+                    "sizeBytes":  72010302
                 },
     "ios":  {
                 "storeUrl":  ""
