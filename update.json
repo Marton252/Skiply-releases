@@ -1,8 +1,8 @@
 {
     "latestVersion":  "1.1.1",
     "latestBuild":  3,
-    "minSupportedBuild":  3,
-    "forceUpdate":  true,
+    "minSupportedBuild":  1,
+    "forceUpdate":  false,
     "publishedAt":  "2026-11-28T10:51:11Z",
     "changelogHu":  "• Teljes körű alkalmazáson belüli OTA frissítés (néma telepítéssel Android 12+-on)\n• Letöltési folyamatjelző finomítás (0.0 MB induló kijelzés)",
     "changelogEn":  "• Full in-app OTA auto-updates with silent install on Android 12+\n• Download progress display polish (0.0 MB initial label)",
