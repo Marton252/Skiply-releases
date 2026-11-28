@@ -17,7 +17,7 @@
     "shorebird":  {
                       "forcePatchUpdate":  false,
                       "minPatchNumber":  0,
-                      "changelogHu":  "• Hosszú 2 soros tárgynév levágás javítása Androidon\n• Közvetlen \u0027Hiba jelentése / visszajelzés\u0027 üzenetküldés a Beállításokban",
-                      "changelogEn":  "• Fix 2-line subject title clipping on Android\n• Direct \u0027Report a bug / feedback\u0027 messaging in Settings"
+                      "changelogHu":  "• Hosszú címek szóhatáron történő sortörése Androidon és iOS-en is (nincs szótörés vagy ... levágás)\n• Teljes \u0027Hibanapló és hibajelentés\u0027 címsor visszaállítva",
+                      "changelogEn":  "• Clean word-boundary wrapping for long titles on both Android and iOS\n• Restored full \u0027Error log \u0026 bug report\u0027 title"
                   }
 }
