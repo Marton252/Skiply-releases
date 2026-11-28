@@ -13,5 +13,11 @@
                 },
     "ios":  {
                 "storeUrl":  ""
-            }
+            },
+    "shorebird":  {
+                      "forcePatchUpdate":  false,
+                      "minPatchNumber":  0,
+                      "changelogHu":  "• Hibanapló lehúzható frissítés (pull-to-refresh)\n• Élő Shorebird azonnali Dart patch teszt",
+                      "changelogEn":  "• Pull-to-refresh on Error Log\n• Live Shorebird instant Dart patch"
+                  }
 }
