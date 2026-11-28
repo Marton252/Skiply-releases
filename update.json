@@ -1,17 +1,17 @@
 {
-    "latestVersion":  "1.3.1",
-    "latestBuild":  6,
+    "latestVersion":  "1.3.2",
+    "latestBuild":  7,
     "minSupportedBuild":  1,
     "forceUpdate":  false,
-    "publishedAt":  "2026-11-28T16:57:27Z",
-    "changelogHu":  "- Anonimizalt, fiktiv BME mintaorarend\n- Jelszoval vedett fejlesztoi mod feloldasa\n- Szimmetrikus gombok, statisztika kartyak es ido/datum mezok Androidon es iOS-en",
-    "changelogEn":  "- Anonymized generic BME demo timetable\n- Password-protected developer mode unlock\n- Symmetrical buttons, stats metric cards, and time/date picker fields on Android and iOS",
+    "publishedAt":  "2026-11-28T17:33:24Z",
+    "changelogHu":  "- Android naptarengedely javitasa (WRITE_CALENDAR deklaracio a device_calendar_plus pluginhez, hogy feldobja az engedelykerest es felismerje a megadott engedelyt)\n- Naptarengedely hibak naplozasa a hibanaploba",
+    "changelogEn":  "- Fixed Android calendar permission prompt and detection (declared WRITE_CALENDAR required by device_calendar_plus)\n- Record calendar permission errors in the error log",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.3.1/skiply-1.3.1-b6.apk",
-                    "sha256":  "6004d9a6171ba21221517a21a1a70ec7c3cd92a60846e702101fc6414f227ad9",
-                    "sizeBytes":  73047210
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.3.2/skiply-1.3.2-b7.apk",
+                    "sha256":  "b076bc8cc1e38541c3dc152447e5f72d4123e66e7e940e2d60baec73b46d6e28",
+                    "sizeBytes":  73047234
                 },
     "ios":  {
-                "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v1.3.1"
+                "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v1.3.2"
             }
 }
