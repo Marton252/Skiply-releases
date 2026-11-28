@@ -17,7 +17,7 @@
     "shorebird":  {
                       "forcePatchUpdate":  false,
                       "minPatchNumber":  0,
-                      "changelogHu":  "• Hibanapló lehúzható frissítés (pull-to-refresh)\n• Élő Shorebird azonnali Dart patch teszt",
-                      "changelogEn":  "• Pull-to-refresh on Error Log\n• Live Shorebird instant Dart patch"
+                      "changelogHu":  "• Verzió formátum: 1.2.0 #2 (4)\n• Letisztultabb Beállítások szöveg és iOS Hibanapló címsor",
+                      "changelogEn":  "• Cleaner patch version format: 1.2.0 #2 (4)\n• Shorter crash reporting text and iOS Error log title"
                   }
 }
