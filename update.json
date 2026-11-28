@@ -17,7 +17,7 @@
     "shorebird":  {
                       "forcePatchUpdate":  false,
                       "minPatchNumber":  0,
-                      "changelogHu":  "• Verzió formátum: 1.2.0 #2 (4)\n• Letisztultabb Beállítások szöveg és iOS Hibanapló címsor",
-                      "changelogEn":  "• Cleaner patch version format: 1.2.0 #2 (4)\n• Shorter crash reporting text and iOS Error log title"
+                      "changelogHu":  "• Hosszú 2 soros tárgynév levágás javítása Androidon\n• Közvetlen \u0027Hiba jelentése / visszajelzés\u0027 üzenetküldés a Beállításokban",
+                      "changelogEn":  "• Fix 2-line subject title clipping on Android\n• Direct \u0027Report a bug / feedback\u0027 messaging in Settings"
                   }
 }
