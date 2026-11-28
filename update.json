@@ -1,14 +1,14 @@
 {
-    "latestVersion":  "1.1.0",
-    "latestBuild":  2,
-    "minSupportedBuild":  1,
-    "forceUpdate":  false,
-    "publishedAt":  "2026-11-28T10:37:06Z",
-    "changelogHu":  "• Automatikus alkalmazáson belüli frissítés (OTA)\n• Gyorsabb naptár-szinkronizálás és frissített UI",
-    "changelogEn":  "• Automatic in-app OTA updates\n• Faster calendar sync and refreshed UI",
+    "latestVersion":  "1.1.1",
+    "latestBuild":  3,
+    "minSupportedBuild":  3,
+    "forceUpdate":  true,
+    "publishedAt":  "2026-11-28T10:51:11Z",
+    "changelogHu":  "• Teljes körű alkalmazáson belüli OTA frissítés (néma telepítéssel Android 12+-on)\n• Letöltési folyamatjelző finomítás (0.0 MB induló kijelzés)",
+    "changelogEn":  "• Full in-app OTA auto-updates with silent install on Android 12+\n• Download progress display polish (0.0 MB initial label)",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.1.0/skiply-1.1.0-b2.apk",
-                    "sha256":  "ac9fa92640d74afce4f9acacc7b5289b43cf3d07e27bc45ae0c0dbae5074786b",
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.1.1/skiply-1.1.1-b3.apk",
+                    "sha256":  "d226b28e5e11fb8a2ed6d0d8815c14e2f1b0c848d24fffd3c72596a97c7bf30b",
                     "sizeBytes":  62323108
                 },
     "ios":  {
