@@ -14,12 +14,6 @@
     "ios":  {
                 "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v2.0.0"
             },
-    "shorebird":  {
-                      "forcePatchUpdate":  false,
-                      "minPatchNumber":  0,
-                      "changelogHu":  "- Skiply 2.0.0 átállás előkészítése (új com.skiply.app csomagnév telepítő)\n- A gyors újraindítás után megjelenik a Skiply v2.0.0 letöltése",
-                      "changelogEn":  "- Prepare Skiply 2.0.0 migration (new com.skiply.app installer)\n- After a quick restart, the Skiply v2.0.0 download will appear"
-                  },
     "migration":  {
                       "targetPackageId":  "com.skiply.app",
                       "version":  "2.0.0",
@@ -28,5 +22,11 @@
                       "sizeBytes":  74288514,
                       "changelogHu":  "- Új com.skiply.app csomagnév irányított frissítéssel és újratelepítési folyamattal\n- Modern, átméretezhető Material You kezdőképernyő widget (2x2–4x4) közvetlen megnyitással\n- Értesítésre kattintva az adott óra, tárgy vagy frissítés nyílik meg + napi frissítés-értesítés\n- Több naptár, .ics/webcal link feliratkozás napi frissítéssel és egyéni események\n- Heti órarend-lapozás (swipe + hétválasztó), iOS húzható GlassTabBar és simább animációk\n- Titkosított .skiply biztonsági mentés, javított múltbeli/nem követett státuszok (Igazolt eltávolítva) és részletes onboarding óraszabályok\n- Tárgykereső, félévváltás, OEM akkumulátor/ébresztés figyelmeztetés és strukturált Diagnosztikai napló",
                       "changelogEn":  "- New com.skiply.app package ID with guided migration and reinstall flow\n- Modern resizable Material You home widget (2x2-4x4) with granular deep-links\n- Direct notification deep-linking (session, course, update) plus daily update notifications\n- Multi-calendar sync, .ics/webcal URL subscriptions with daily refresh, and custom events\n- Timetable horizontal week swipe \u0026 picker, iOS drag-scrub GlassTabBar, and smooth animations\n- Encrypted .skiply backups, fixed past/untracked statuses (excused removed), and rich onboarding course rules\n- Course search, semester rollover, OEM battery/alarm health check, and structured Diagnostics Inspector"
+                  },
+    "shorebird":  {
+                      "forcePatchUpdate":  false,
+                      "minPatchNumber":  0,
+                      "changelogHu":  "- A hibák és teszthibák mostantól a Tevékenységnapló idővonalán is megjelennek\n- A hibajelentések automatikusan csatolják a legutóbbi diagnosztikai eseményeket\n- Elmúlt órákra kattintva a helyes Lezajlott / Megerősítésre vár státusz jelenik meg Következő helyett",
+                      "changelogEn":  "- Recorded errors and test errors now also appear chronologically in the Activity Log\n- Bug reports now automatically attach recent diagnostic activity events\n- Session detail and add-session sheets now show Completed / Needs confirmation instead of Upcoming for past sessions"
                   }
 }
