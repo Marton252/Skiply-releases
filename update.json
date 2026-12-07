@@ -1,18 +1,32 @@
 {
-    "latestVersion":  "2.0.0",
-    "latestBuild":  8,
+    "latestVersion":  "1.3.2",
+    "latestBuild":  7,
     "minSupportedBuild":  1,
     "forceUpdate":  false,
-    "publishedAt":  "2026-12-07T09:39:37Z",
-    "changelogHu":  "- Új com.skiply.app csomagnév irányított frissítéssel és újratelepítési folyamattal\n- Modern, átméretezhető Material You kezdőképernyő widget (2x2–4x4) közvetlen megnyitással\n- Értesítésre kattintva az adott óra, tárgy vagy frissítés nyílik meg + napi frissítés-értesítés\n- Több naptár, .ics/webcal link feliratkozás napi frissítéssel és egyéni események\n- Heti órarend-lapozás (swipe + hétválasztó), iOS húzható GlassTabBar és simább animációk\n- Titkosított .skiply biztonsági mentés, javított múltbeli/nem követett státuszok (Igazolt eltávolítva) és részletes onboarding óraszabályok\n- Tárgykereső, félévváltás, OEM akkumulátor/ébresztés figyelmeztetés és strukturált Diagnosztikai napló",
-    "changelogEn":  "- New com.skiply.app package ID with guided migration and reinstall flow\n- Modern resizable Material You home widget (2x2-4x4) with granular deep-links\n- Direct notification deep-linking (session, course, update) plus daily update notifications\n- Multi-calendar sync, .ics/webcal URL subscriptions with daily refresh, and custom events\n- Timetable horizontal week swipe \u0026 picker, iOS drag-scrub GlassTabBar, and smooth animations\n- Encrypted .skiply backups, fixed past/untracked statuses (excused removed), and rich onboarding course rules\n- Course search, semester rollover, OEM battery/alarm health check, and structured Diagnostics Inspector",
+    "publishedAt":  "2026-12-07T10:08:25Z",
+    "changelogHu":  "- Skiply 2.0.0 frissítés előkészítése (új com.skiply.app csomagnév)",
+    "changelogEn":  "- Prepare Skiply 2.0.0 upgrade (new com.skiply.app package ID)",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v2.0.0/skiply-2.0.0-b8.apk",
-                    "sha256":  "ae673a412c512717af8c21d751c93aee1d8da67119ef4b87228ce6a0a6c710ae",
-                    "sizeBytes":  74288514
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v1.3.2/skiply-1.3.2-b7.apk",
+                    "sha256":  "b076bc8cc1e38541c3dc152447e5f72d4123e66e7e940e2d60baec73b46d6e28",
+                    "sizeBytes":  73047234
                 },
     "ios":  {
                 "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v2.0.0"
             },
-    "targetPackageId":  "com.skiply.app"
+    "shorebird":  {
+                      "forcePatchUpdate":  false,
+                      "minPatchNumber":  0,
+                      "changelogHu":  "- Skiply 2.0.0 átállás előkészítése (új com.skiply.app csomagnév telepítő)\n- A gyors újraindítás után megjelenik a Skiply v2.0.0 letöltése",
+                      "changelogEn":  "- Prepare Skiply 2.0.0 migration (new com.skiply.app installer)\n- After a quick restart, the Skiply v2.0.0 download will appear"
+                  },
+    "migration":  {
+                      "targetPackageId":  "com.skiply.app",
+                      "version":  "2.0.0",
+                      "build":  8,
+                      "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v2.0.0/skiply-2.0.0-b8.apk",
+                      "sizeBytes":  74288514,
+                      "changelogHu":  "- Új com.skiply.app csomagnév irányított frissítéssel és újratelepítési folyamattal\n- Modern, átméretezhető Material You kezdőképernyő widget (2x2–4x4) közvetlen megnyitással\n- Értesítésre kattintva az adott óra, tárgy vagy frissítés nyílik meg + napi frissítés-értesítés\n- Több naptár, .ics/webcal link feliratkozás napi frissítéssel és egyéni események\n- Heti órarend-lapozás (swipe + hétválasztó), iOS húzható GlassTabBar és simább animációk\n- Titkosított .skiply biztonsági mentés, javított múltbeli/nem követett státuszok (Igazolt eltávolítva) és részletes onboarding óraszabályok\n- Tárgykereső, félévváltás, OEM akkumulátor/ébresztés figyelmeztetés és strukturált Diagnosztikai napló",
+                      "changelogEn":  "- New com.skiply.app package ID with guided migration and reinstall flow\n- Modern resizable Material You home widget (2x2-4x4) with granular deep-links\n- Direct notification deep-linking (session, course, update) plus daily update notifications\n- Multi-calendar sync, .ics/webcal URL subscriptions with daily refresh, and custom events\n- Timetable horizontal week swipe \u0026 picker, iOS drag-scrub GlassTabBar, and smooth animations\n- Encrypted .skiply backups, fixed past/untracked statuses (excused removed), and rich onboarding course rules\n- Course search, semester rollover, OEM battery/alarm health check, and structured Diagnostics Inspector"
+                  }
 }
