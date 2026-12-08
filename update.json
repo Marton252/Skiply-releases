@@ -1,18 +1,18 @@
 {
-    "latestVersion":  "2.0.1",
-    "latestBuild":  9,
+    "latestVersion":  "2.0.2",
+    "latestBuild":  10,
     "minSupportedBuild":  1,
     "forceUpdate":  false,
-    "publishedAt":  "2026-12-07T21:52:00Z",
-    "changelogHu":  "• Haptikus visszajelzés az egész appban és ujjhúzós Android alsó menü + kitöltött aktív ikonok\n• Több naptár egyidejű kijelölése importáláskor és globális alapértelmezett követelmény (alapból 70%)\n• Megbízhatóbb háttér-értesítések, widget és iOS geofencing, gyorsabb felület, felugró értesítés és mélylink javítások",
-    "changelogEn":  "• App-wide haptic feedback, Android drag-scrub bottom navigation bar, and filled active tab icons\n• Multi-calendar selection on device calendar connect and global configurable default requirement (70% default)\n• Reliable background widget/notifications \u0026 iOS geofencing, faster UI, auto-dismissing Undo toasts, and deep-link route fixes",
+    "publishedAt":  "2026-12-08T12:46:49Z",
+    "changelogHu":  "• Régi 1.3.2-es (.json) biztonsági mentések teljes visszaállításának támogatása (státusz- és naptárforrás-migrációval)\n• Android kezdőképernyő-widget átméretezési és 4x2 sor-levágási hiba javítása\n• Frissített függőségek és hibajavítások",
+    "changelogEn":  "• Full restore support for legacy 1.3.2 (.json) backups (with automatic status \u0026 calendar source migration)\n• Fixed Android home screen widget full-width resizing and 4x2 bottom row clipping\n• Updated dependencies and stability improvements",
     "android":  {
-                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v2.0.1/skiply-2.0.1-b9.apk",
-                    "sha256":  "18d06b1d3e4b32fe6c77d61dd3c98dd32b2e43e28b47e39b5baafffebec1590e",
-                    "sizeBytes":  74649974
+                    "apkUrl":  "https://github.com/Marton252/Skiply-releases/releases/download/v2.0.2/skiply-2.0.2-b10.apk",
+                    "sha256":  "e809538a33f1cd8e32e797baf55bce0eac4c9578075919c20ef671d27bd9f464",
+                    "sizeBytes":  74682702
                 },
     "ios":  {
-                "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v2.0.1"
+                "storeUrl":  "https://github.com/Marton252/Skiply-releases/releases/tag/v2.0.2"
             },
     "targetPackageId":  "com.skiply.app"
 }
